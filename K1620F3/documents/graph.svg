@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164mm" height="156mm" viewBox="0 0 164 156"><rect width="100%" height="100%" fill="white"/>
+<text x="5" y="8.176400000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.46" font-weight="700">Пуск и забор</text>
+<path d="M38 7L158 7" stroke="black" stroke-width="0.18" fill="none"/>
+<text x="5" y="38.1764" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.46" font-weight="700">Обмен у гнезда</text>
+<path d="M38 37L158 37" stroke="black" stroke-width="0.18" fill="none"/>
+<text x="5" y="68.1764" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.46" font-weight="700">Снятие детали</text>
+<path d="M38 67L158 67" stroke="black" stroke-width="0.18" fill="none"/>
+<text x="5" y="98.1764" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.46" font-weight="700">Установка</text>
+<path d="M38 97L158 97" stroke="black" stroke-width="0.18" fill="none"/>
+<text x="5" y="128.1764" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.46" font-weight="700">Возврат</text>
+<path d="M38 127L158 127" stroke="black" stroke-width="0.18" fill="none"/>
+<circle cx="14" cy="17" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="14" y="18.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">1</text>
+<text x="14" y="26.290000000000003" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">M</text>
+<path d="M19 17L43 17" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 17L41.539057695500304 16.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 17L41.539057695500304 17.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="31" y="14.930200000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">m5 · ¬m2</text>
+<circle cx="48" cy="17" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="48" y="18.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">2</text>
+<text x="48" y="26.290000000000003" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">F</text>
+<path d="M53 17L77 17" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 17L75.5390576955003 16.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 17L75.5390576955003 17.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="65" y="14.930200000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">↑f3 · f1 · p21</text>
+<circle cx="82" cy="17" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="82" y="18.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">3</text>
+<text x="82" y="26.290000000000003" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A+</text>
+<path d="M87 17L111 17" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M111 17L109.5390576955003 16.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M111 17L109.5390576955003 17.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="99" y="14.930200000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">a2 · ¬a1</text>
+<circle cx="116" cy="17" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="116" y="18.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">4</text>
+<text x="116" y="26.290000000000003" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">D1+</text>
+<path d="M121 17L145 17" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M145 17L143.5390576955003 16.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M145 17L143.5390576955003 17.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="133" y="14.930200000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">d12 · p11</text>
+<circle cx="150" cy="17" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="150" y="18.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">5</text>
+<text x="150" y="26.290000000000003" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A−</text>
+<path d="M155 17L162 17" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M162 17L162 47" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M162 47L155 47" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M155 47L156.4609423044997 47.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M155 47L156.4609423044997 46.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="147" y="31.02" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.0" font-weight="400">a1 · ¬p21</text>
+<circle cx="150" cy="47" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="150" y="48.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">6</text>
+<text x="150" y="56.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">C2</text>
+<path d="M145 47L121 47" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M121 47L122.4609423044997 47.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M121 47L122.4609423044997 46.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="133" y="44.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">c2</text>
+<circle cx="116" cy="47" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="116" y="48.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">7</text>
+<text x="116" y="56.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A+</text>
+<path d="M111 47L87 47" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M87 47L88.4609423044997 47.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M87 47L88.4609423044997 46.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="99" y="44.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">a2 · ¬p21</text>
+<circle cx="82" cy="47" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="82" y="48.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">8</text>
+<text x="82" y="56.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">D2−</text>
+<path d="M77 47L53 47" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M53 47L54.460942304499696 47.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M53 47L54.460942304499696 46.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="65" y="44.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">d21 · p21</text>
+<circle cx="48" cy="47" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="48" y="48.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">9</text>
+<text x="48" y="56.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A−</text>
+<path d="M43 47L19 47" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M19 47L20.460942304499692 47.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M19 47L20.460942304499692 46.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="31" y="44.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">a1 · ¬p12 · p11</text>
+<circle cx="14" cy="47" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="14" y="48.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">10</text>
+<text x="14" y="56.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">X</text>
+<path d="M9 47L2 47" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M2 47L2 77" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M2 77L9 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M9 77L7.539057695500307 76.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M9 77L7.539057695500307 77.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="17" y="60.77219255132277" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.2711545627140297" font-weight="400">m2 · m1 · m3 · ¬m5</text>
+<circle cx="14" cy="77" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="14" y="78.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">11</text>
+<text x="14" y="86.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">B2</text>
+<path d="M19 77L43 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 77L41.539057695500304 76.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 77L41.539057695500304 77.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="31" y="74.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">b2</text>
+<circle cx="48" cy="77" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="48" y="78.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">12</text>
+<text x="48" y="86.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A+</text>
+<path d="M53 77L77 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 77L75.5390576955003 76.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 77L75.5390576955003 77.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="65" y="74.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">a2</text>
+<circle cx="82" cy="77" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="82" y="78.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">13</text>
+<text x="82" y="86.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">D2+</text>
+<path d="M87 77L111 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M111 77L109.5390576955003 76.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M111 77L109.5390576955003 77.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="99" y="74.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">d22 · p12</text>
+<circle cx="116" cy="77" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="116" y="78.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">14</text>
+<text x="116" y="86.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">E−</text>
+<path d="M121 77L145 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M145 77L143.5390576955003 76.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M145 77L143.5390576955003 77.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="133" y="74.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">e1 · ¬e2</text>
+<circle cx="150" cy="77" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="150" y="78.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">15</text>
+<text x="150" y="86.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">B3</text>
+<path d="M155 77L162 77" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M162 77L162 107" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M162 107L155 107" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M155 107L156.4609423044997 107.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M155 107L156.4609423044997 106.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="147" y="91.02" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.0" font-weight="400">b3</text>
+<circle cx="150" cy="107" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="150" y="108.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">16</text>
+<text x="150" y="116.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">C1</text>
+<path d="M145 107L121 107" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M121 107L122.4609423044997 107.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M121 107L122.4609423044997 106.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="133" y="104.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">c1</text>
+<circle cx="116" cy="107" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="116" y="108.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">17</text>
+<text x="116" y="116.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">B2</text>
+<path d="M111 107L87 107" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M87 107L88.4609423044997 107.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M87 107L88.4609423044997 106.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="99" y="104.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">b2</text>
+<circle cx="82" cy="107" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="82" y="108.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">18</text>
+<text x="82" y="116.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">E+</text>
+<path d="M77 107L53 107" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M53 107L54.460942304499696 107.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M53 107L54.460942304499696 106.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="65" y="104.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">e2 · ¬e1</text>
+<circle cx="48" cy="107" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="48" y="108.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">19</text>
+<text x="48" y="116.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">D1−</text>
+<path d="M43 107L19 107" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M19 107L20.460942304499692 107.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M19 107L20.460942304499692 106.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="31" y="104.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">d11 · e2</text>
+<circle cx="14" cy="107" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="14" y="108.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">20</text>
+<text x="14" y="116.28999999999999" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">A−</text>
+<path d="M9 107L2 107" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M2 107L2 137" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M2 137L9 137" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M9 137L7.539057695500307 136.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M9 137L7.539057695500307 137.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="17" y="121.0095339720244" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.9692175647776566" font-weight="400">a1 · ¬p11 · p12</text>
+<circle cx="14" cy="137" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="14" y="138.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">21</text>
+<text x="14" y="146.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">B1</text>
+<path d="M19 137L43 137" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 137L41.539057695500304 136.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M43 137L41.539057695500304 137.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="31" y="134.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">b1 · a1</text>
+<circle cx="48" cy="137" r="5" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="48" y="138.19" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">22</text>
+<text x="48" y="146.29" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.5" font-weight="700">X0</text>
+<path d="M53 137L77 137" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 137L75.5390576955003 136.34758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M77 137L75.5390576955003 137.65241672489532" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="65" y="134.9302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="400">¬m3</text>
+<text x="99" y="138.122" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.3" font-weight="700">R · S0 → 1</text>
+<text x="99" y="146.0608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="400">¬R → окончание</text>
+</svg>

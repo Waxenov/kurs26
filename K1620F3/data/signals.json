@@ -1,0 +1,306 @@
+[
+  {
+    "channel": 1,
+    "tag": "a1",
+    "unit": "A",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "Рука втянута"
+  },
+  {
+    "channel": 2,
+    "tag": "a2",
+    "unit": "A",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "Рука выдвинута"
+  },
+  {
+    "channel": 3,
+    "tag": "b1",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "input",
+    "meaning": "Колонна у накопителя"
+  },
+  {
+    "channel": 4,
+    "tag": "b2",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "input",
+    "meaning": "Колонна у патрона"
+  },
+  {
+    "channel": 5,
+    "tag": "b3",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "input",
+    "meaning": "Достигнут угол отвода от патрона"
+  },
+  {
+    "channel": 6,
+    "tag": "c1",
+    "unit": "C",
+    "interface": "Сеть",
+    "direction": "input",
+    "meaning": "Головка в положении D1 к рабочей точке (0°)"
+  },
+  {
+    "channel": 7,
+    "tag": "c2",
+    "unit": "C",
+    "interface": "Сеть",
+    "direction": "input",
+    "meaning": "Головка в положении D2 к рабочей точке (180°)"
+  },
+  {
+    "channel": 8,
+    "tag": "d11",
+    "unit": "D1",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "Губки D1 открыты"
+  },
+  {
+    "channel": 9,
+    "tag": "d12",
+    "unit": "D1",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "D1 в рабочем диапазоне зажима"
+  },
+  {
+    "channel": 10,
+    "tag": "p11",
+    "unit": "D1",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "В D1 обнаружена заготовка"
+  },
+  {
+    "channel": 11,
+    "tag": "d21",
+    "unit": "D2",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "Губки D2 открыты"
+  },
+  {
+    "channel": 12,
+    "tag": "d22",
+    "unit": "D2",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "D2 в рабочем диапазоне зажима"
+  },
+  {
+    "channel": 13,
+    "tag": "p12",
+    "unit": "D2",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "В D2 обнаружена готовая деталь"
+  },
+  {
+    "channel": 14,
+    "tag": "e1",
+    "unit": "E",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "ЧПУ подтверждает разжим патрона"
+  },
+  {
+    "channel": 15,
+    "tag": "e2",
+    "unit": "E",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "ЧПУ подтверждает зажим патрона"
+  },
+  {
+    "channel": 16,
+    "tag": "f1",
+    "unit": "F",
+    "interface": "Привод F",
+    "direction": "input",
+    "meaning": "Гнездо зафиксировано на позиции обмена"
+  },
+  {
+    "channel": 17,
+    "tag": "f3",
+    "unit": "F",
+    "interface": "Привод F",
+    "direction": "input",
+    "meaning": "Завершён новый шаг цепи, квитанция привода"
+  },
+  {
+    "channel": 18,
+    "tag": "p21",
+    "unit": "F",
+    "interface": "DI",
+    "direction": "input",
+    "meaning": "В рабочем гнезде есть предмет любого типа"
+  },
+  {
+    "channel": 19,
+    "tag": "m1",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "Шпиндель остановлен"
+  },
+  {
+    "channel": 20,
+    "tag": "m2",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "Обработка текущей заготовки закончена"
+  },
+  {
+    "channel": 21,
+    "tag": "m3",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "ЧПУ разрешает обмен деталями"
+  },
+  {
+    "channel": 22,
+    "tag": "m5",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "input",
+    "meaning": "ЧПУ приняло пуск, обработка выполняется"
+  },
+  {
+    "channel": 23,
+    "tag": "Y1",
+    "unit": "A",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Выдвинуть руку"
+  },
+  {
+    "channel": 24,
+    "tag": "Y2",
+    "unit": "A",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Втянуть руку"
+  },
+  {
+    "channel": 25,
+    "tag": "YB1",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "output",
+    "meaning": "Перейти к накопителю"
+  },
+  {
+    "channel": 26,
+    "tag": "YB2",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "output",
+    "meaning": "Перейти к патрону"
+  },
+  {
+    "channel": 27,
+    "tag": "YB3",
+    "unit": "B",
+    "interface": "Сеть",
+    "direction": "output",
+    "meaning": "Отвести деталь от патрона"
+  },
+  {
+    "channel": 28,
+    "tag": "YC1",
+    "unit": "C",
+    "interface": "Сеть",
+    "direction": "output",
+    "meaning": "Поставить D1 в рабочее положение"
+  },
+  {
+    "channel": 29,
+    "tag": "YC2",
+    "unit": "C",
+    "interface": "Сеть",
+    "direction": "output",
+    "meaning": "Поставить D2 в рабочее положение"
+  },
+  {
+    "channel": 30,
+    "tag": "Y3",
+    "unit": "D1",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Зажать заготовку"
+  },
+  {
+    "channel": 31,
+    "tag": "Y4",
+    "unit": "D1",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Раскрыть D1"
+  },
+  {
+    "channel": 32,
+    "tag": "Y5",
+    "unit": "D2",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Зажать готовую деталь"
+  },
+  {
+    "channel": 33,
+    "tag": "Y6",
+    "unit": "D2",
+    "interface": "DO",
+    "direction": "output",
+    "meaning": "Раскрыть D2"
+  },
+  {
+    "channel": 34,
+    "tag": "YE1",
+    "unit": "E",
+    "interface": "ЧПУ",
+    "direction": "output",
+    "meaning": "Запросить разжим патрона"
+  },
+  {
+    "channel": 35,
+    "tag": "YE2",
+    "unit": "E",
+    "interface": "ЧПУ",
+    "direction": "output",
+    "meaning": "Запросить зажим патрона"
+  },
+  {
+    "channel": 36,
+    "tag": "YF",
+    "unit": "F",
+    "interface": "Привод F",
+    "direction": "output",
+    "meaning": "Выполнить один шаг цепи"
+  },
+  {
+    "channel": 37,
+    "tag": "YM1",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "output",
+    "meaning": "Запросить пуск программы обработки"
+  },
+  {
+    "channel": 38,
+    "tag": "YM3",
+    "unit": "M",
+    "interface": "ЧПУ",
+    "direction": "output",
+    "meaning": "Запросить и удерживать режим обмена"
+  }
+]

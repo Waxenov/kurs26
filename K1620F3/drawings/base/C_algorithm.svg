@@ -1,0 +1,1043 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420"><rect width="100%" height="100%" fill="white"/>
+<path d="M20 5L292 5" stroke="black" stroke-width="0.65" fill="none"/>
+<path d="M292 5L292 415" stroke="black" stroke-width="0.65" fill="none"/>
+<path d="M292 415L20 415" stroke="black" stroke-width="0.65" fill="none"/>
+<path d="M20 415L20 5" stroke="black" stroke-width="0.65" fill="none"/>
+<text x="25" y="14.598" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="4.7" font-weight="700">К1620Ф3</text>
+<text x="156" y="14.666" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="4.9" font-weight="700">АЛГОРИТМ УПРАВЛЕНИЯ</text>
+<text x="287" y="14.122" font-family="Liberation Sans,Arial,sans-serif" text-anchor="end" font-size="3.3" font-weight="700">03 / 03</text>
+<path d="M24 19L288 19" stroke="black" stroke-width="0.4" fill="none"/>
+<path d="M107 360L292 360" stroke="black" stroke-width="0.55" fill="none"/>
+<path d="M292 360L292 415" stroke="black" stroke-width="0.55" fill="none"/>
+<path d="M292 415L107 415" stroke="black" stroke-width="0.55" fill="none"/>
+<path d="M107 415L107 360" stroke="black" stroke-width="0.55" fill="none"/>
+<path d="M124 360L124 415" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M147 360L147 415" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M162 360L162 415" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M174 360L174 415" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M107 365L185 365" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 370L185 370" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 375L185 375" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 380L185 380" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 385L185 385" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 390L185 390" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 395L185 395" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 400L185 400" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 405L185 405" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M107 410L185 410" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M185 360L185 415" stroke="black" stroke-width="0.5" fill="none"/>
+<path d="M185 375L292 375" stroke="black" stroke-width="0.5" fill="none"/>
+<path d="M250 375L250 415" stroke="black" stroke-width="0.4" fill="none"/>
+<path d="M250 381L292 381" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M250 391L292 391" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M250 398L292 398" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M264 375L264 391" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M278 375L278 391" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M271 391L271 398" stroke="black" stroke-width="0.25" fill="none"/>
+<text x="115.5" y="383.3092" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.38" font-weight="400">Изм.</text>
+<text x="135.5" y="383.3092" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.38" font-weight="400">Лист</text>
+<text x="154.5" y="383.3092" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.38" font-weight="400">№ докум.</text>
+<text x="168" y="383.3092" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.38" font-weight="400">Подп.</text>
+<text x="179.5" y="383.3092" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.38" font-weight="400">Дата</text>
+<text x="109" y="388.35" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.5" font-weight="400">Разраб.</text>
+<text x="109" y="393.35" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.5" font-weight="400">Пров.</text>
+<text x="109" y="403.35" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.5" font-weight="400">Н. контр.</text>
+<text x="109" y="408.35" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.5" font-weight="400">Утв.</text>
+<text x="217.5" y="383.105" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.25" font-weight="400">Роботизированный</text>
+<text x="217.5" y="388.105" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.25" font-weight="400">токарный комплекс</text>
+<text x="217.5" y="397.292" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.8" font-weight="700">Алгоритм</text>
+<text x="217.5" y="403.292" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.8" font-weight="700">управления</text>
+<text x="257" y="378.7888" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.32" font-weight="400">Лит.</text>
+<text x="271" y="378.7888" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.32" font-weight="400">Масса</text>
+<text x="285" y="378.7888" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.32" font-weight="400">Масштаб</text>
+<text x="285" y="386.952" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Б/м</text>
+<text x="260" y="395.401" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.65" font-weight="400">Лист  1</text>
+<text x="281" y="395.401" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.65" font-weight="400">Листов  1</text>
+<text x="271" y="404.656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.4" font-weight="700">ОмГТУ</text>
+<text x="271" y="410.088" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.2" font-weight="400">АТП-242</text>
+<text x="24" y="365.037" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.05" font-weight="700">ОБОЗНАЧЕНИЯ</text>
+<text x="24" y="370.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">S0 — исходное состояние по записке.</text>
+<text x="24" y="375.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">R — запрос продолжения и запас гнёзд.</text>
+<text x="24" y="380.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">Кружки 1, 2, 3 — переходы между ветвями.</text>
+<text x="24" y="385.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">На шаге действуют указанные команды.</text>
+<text x="24" y="390.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">«Нет» возвращает к опросу входов.</text>
+<text x="24" y="395.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">¬ — инверсия,   · — И,   ↑ — фронт.</text>
+<text x="24" y="400.9656" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.84" font-weight="400">Графика показывает штатный цикл.</text>
+<text x="24" y="411.935" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.75" font-weight="400">Учебный проект    •    Формат А3</text>
+<text x="66" y="26.0302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="700">ПУСК И ЗАБОР ЗАГОТОВКИ</text>
+<path d="M27 29L104 29" stroke="black" stroke-width="0.22" fill="none"/>
+<path d="M42 32L82 32" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M42 40L82 40" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M42.0 40.0L41.68616361708862 39.98766933493251" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.68616361708862 39.98766933493251L41.374262139839075 39.95075336238055" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.374262139839075 39.95075336238055L41.06621854457638 39.88947968159071" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.06621854457638 39.88947968159071L40.763932022500214 39.804226065180615" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.763932022500214 39.804226065180615L40.46926627053964 39.695518130045144" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.46926627053964 39.695518130045144L40.18403800104181 39.56402609675347" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.18403800104181 39.56402609675347L39.9100057411362 39.41056065741637" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.9100057411362 39.41056065741637L39.64885899083011 39.236067977499786" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.64885899083011 39.236067977499786L39.402207806679264 39.04162386240012" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.402207806679264 39.04162386240012L39.17157287525381 38.82842712474619" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.17157287525381 38.82842712474619L38.95837613759988 38.597792193320736" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.95837613759988 38.597792193320736L38.763932022500214 38.35114100916989" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.763932022500214 38.35114100916989L38.58943934258363 38.0899942588638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.58943934258363 38.0899942588638L38.43597390324653 37.81596199895819" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.43597390324653 37.81596199895819L38.304481869954856 37.53073372946036" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.304481869954856 37.53073372946036L38.195773934819385 37.23606797749979" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.195773934819385 37.23606797749979L38.11052031840929 36.93378145542362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.11052031840929 36.93378145542362L38.04924663761945 36.625737860160925" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.04924663761945 36.625737860160925L38.01233066506749 36.31383638291138" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.01233066506749 36.31383638291138L38.0 36.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.0 36.0L38.01233066506749 35.686163617088624" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.01233066506749 35.686163617088624L38.04924663761945 35.374262139839075" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.04924663761945 35.374262139839075L38.11052031840929 35.06621854457638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.11052031840929 35.06621854457638L38.195773934819385 34.763932022500214" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.195773934819385 34.763932022500214L38.304481869954856 34.46926627053964" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.304481869954856 34.46926627053964L38.43597390324653 34.18403800104181" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.43597390324653 34.18403800104181L38.58943934258363 33.9100057411362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.58943934258363 33.9100057411362L38.76393202250021 33.64885899083011" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.76393202250021 33.64885899083011L38.95837613759988 33.402207806679264" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M38.95837613759988 33.402207806679264L39.17157287525381 33.17157287525381" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.17157287525381 33.17157287525381L39.402207806679264 32.95837613759988" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.402207806679264 32.95837613759988L39.64885899083011 32.763932022500214" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.64885899083011 32.763932022500214L39.9100057411362 32.58943934258363" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M39.9100057411362 32.58943934258363L40.18403800104181 32.43597390324653" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.18403800104181 32.43597390324653L40.46926627053964 32.304481869954856" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.46926627053964 32.304481869954856L40.76393202250021 32.195773934819385" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M40.76393202250021 32.195773934819385L41.06621854457638 32.11052031840929" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.06621854457638 32.11052031840929L41.374262139839075 32.04924663761945" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.374262139839075 32.04924663761945L41.686163617088624 32.01233066506749" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M41.686163617088624 32.01233066506749L42.0 32.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.0 32.0L82.31383638291138 32.01233066506749" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.31383638291138 32.01233066506749L82.62573786016092 32.04924663761945" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.62573786016092 32.04924663761945L82.93378145542363 32.11052031840929" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.93378145542363 32.11052031840929L83.23606797749979 32.195773934819385" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.23606797749979 32.195773934819385L83.53073372946037 32.304481869954856" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.53073372946037 32.304481869954856L83.81596199895819 32.43597390324653" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.81596199895819 32.43597390324653L84.0899942588638 32.58943934258363" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.0899942588638 32.58943934258363L84.3511410091699 32.763932022500214" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.3511410091699 32.763932022500214L84.59779219332073 32.95837613759988" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.59779219332073 32.95837613759988L84.82842712474618 33.17157287525381" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.82842712474618 33.17157287525381L85.04162386240013 33.402207806679264" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.04162386240013 33.402207806679264L85.23606797749979 33.64885899083011" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.23606797749979 33.64885899083011L85.41056065741637 33.9100057411362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.41056065741637 33.9100057411362L85.56402609675347 34.18403800104181" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.56402609675347 34.18403800104181L85.69551813004514 34.46926627053964" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.69551813004514 34.46926627053964L85.80422606518061 34.763932022500214" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.80422606518061 34.763932022500214L85.8894796815907 35.06621854457638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.8894796815907 35.06621854457638L85.95075336238055 35.374262139839075" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.95075336238055 35.374262139839075L85.9876693349325 35.68616361708862" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.9876693349325 35.68616361708862L86.0 36.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M86.0 36.0L85.9876693349325 36.31383638291138" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.9876693349325 36.31383638291138L85.95075336238055 36.625737860160925" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.95075336238055 36.625737860160925L85.8894796815907 36.93378145542362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.8894796815907 36.93378145542362L85.80422606518061 37.236067977499786" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.80422606518061 37.236067977499786L85.69551813004514 37.53073372946036" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.69551813004514 37.53073372946036L85.56402609675347 37.81596199895819" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.56402609675347 37.81596199895819L85.41056065741637 38.0899942588638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.41056065741637 38.0899942588638L85.23606797749979 38.35114100916989" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.23606797749979 38.35114100916989L85.04162386240013 38.597792193320736" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M85.04162386240013 38.597792193320736L84.82842712474618 38.82842712474619" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.82842712474618 38.82842712474619L84.59779219332073 39.04162386240012" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.59779219332073 39.04162386240012L84.3511410091699 39.236067977499786" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.3511410091699 39.236067977499786L84.0899942588638 39.41056065741637" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M84.0899942588638 39.41056065741637L83.81596199895819 39.56402609675347" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.81596199895819 39.56402609675347L83.53073372946037 39.695518130045144" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.53073372946037 39.695518130045144L83.23606797749979 39.804226065180615" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M83.23606797749979 39.804226065180615L82.93378145542363 39.88947968159071" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.93378145542363 39.88947968159071L82.62573786016092 39.95075336238055" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.62573786016092 39.95075336238055L82.31383638291138 39.98766933493251" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M82.31383638291138 39.98766933493251L82.0 40.0" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="62" y="37.02" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3" font-weight="700">Пуск</text>
+<circle cx="31" cy="43" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="31" y="44.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">3</text>
+<path d="M34.4 43L62 43" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 43L60.539057695500304 42.34758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 43L60.539057695500304 43.65241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 40L62 50.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 50.3L62.65241672489531 48.8390576955003" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 50.3L61.34758327510469 48.8390576955003" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 57L62 50.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 50.3L87 57" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 57L62 63.7" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 63.7L37 57" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="58.0336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">S0 = 1?</text>
+<text x="35" y="54.632999999999996" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.45" font-weight="400">Нет</text>
+<path d="M37 57L28 57" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M28 57L28 70" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M28 70L37 70" stroke="black" stroke-width="0.25" fill="none"/>
+<text x="33" y="67.31800000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.7" font-weight="700">Стоп</text>
+<path d="M37 68.6L37 71.4" stroke="black" stroke-width="0.25" fill="none"/>
+<text x="66" y="66.884" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.6" font-weight="400">Да</text>
+<path d="M62 63.7L62 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 77L62.65241672489531 75.5390576955003" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 77L61.34758327510469 75.5390576955003" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 77L88 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 77L88 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 86L36 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 86L36 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 77L44 86" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="82.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">01</text>
+<text x="66" y="80.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Пуск программы ЧПУ</text>
+<text x="66" y="84.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YM1</text>
+<path d="M62 86L62 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 89.3L62.52193337991625 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 89.3L61.47806662008375 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 89.3L85 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 89.3L82 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 95L39 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 95L42 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="93.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   m5, m2</text>
+<path d="M62 95L62 96.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 96.9L62.45669170742672 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 96.9L61.54330829257328 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 103.6L62 96.89999999999999" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 96.89999999999999L87 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 103.6L62 110.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 110.3L37 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="104.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">m5 · ¬m2 ?</text>
+<path d="M87 103.6L96 103.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 103.6L96 92.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 92.1L83.6 92.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 92.1L85.06094230449969 92.75241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 92.1L85.06094230449969 91.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="101.9772" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="111.06020000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 110.3L62 113" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 113L62.50970056632446 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 113L61.49029943367554 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 113L88 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 113L88 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 122L36 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 122L36 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 113L44 122" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="118.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">02</text>
+<text x="66" y="116.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Шаг накопителя</text>
+<text x="66" y="120.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YF</text>
+<path d="M62 122L62 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 125.3L62.52193337991625 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 125.3L61.47806662008375 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 125.3L85 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 125.3L82 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 131L39 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 131L42 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="129.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   f3, f1, p21</text>
+<path d="M62 131L62 132.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 132.9L62.45669170742672 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 132.9L61.54330829257328 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 139.6L62 132.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 132.9L87 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 139.6L62 146.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 146.29999999999998L37 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="140.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">↑f3 · f1 · p21 ?</text>
+<path d="M87 139.6L96 139.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 139.6L96 128.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 128.1L83.6 128.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 128.1L85.06094230449969 128.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 128.1L85.06094230449969 127.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="137.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="147.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 146.3L62 149" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 149L62.50970056632446 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 149L61.49029943367554 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 149L88 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 149L88 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 158L36 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 158L36 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 149L44 158" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="154.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">03</text>
+<text x="66" y="152.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Подвод D1 к гнезду</text>
+<text x="66" y="156.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y1</text>
+<path d="M62 158L62 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 161.3L62.52193337991625 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 161.3L61.47806662008375 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 161.3L85 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 161.3L82 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 167L39 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 167L42 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="165.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a2, a1</text>
+<path d="M62 167L62 168.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 168.9L62.45669170742672 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 168.9L61.54330829257328 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 175.6L62 168.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 168.9L87 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 175.6L62 182.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 182.29999999999998L37 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="176.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a2 · ¬a1 ?</text>
+<path d="M87 175.6L96 175.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 175.6L96 164.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 164.1L83.6 164.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 164.1L85.06094230449969 164.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 164.1L85.06094230449969 163.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="173.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="183.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 182.3L62 185" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 185L62.50970056632446 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 185L61.49029943367554 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 185L88 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 185L88 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 194L36 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 194L36 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 185L44 194" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="190.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">04</text>
+<text x="66" y="188.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Зажим заготовки</text>
+<text x="66" y="192.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y3</text>
+<path d="M62 194L62 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 197.3L62.52193337991625 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 197.3L61.47806662008375 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 197.3L85 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 197.3L82 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 203L39 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 203L42 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="201.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   d12, p11</text>
+<path d="M62 203L62 204.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 204.9L62.45669170742672 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 204.9L61.54330829257328 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 211.6L62 204.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 204.9L87 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 211.6L62 218.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 218.29999999999998L37 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="212.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">d12 · p11 ?</text>
+<path d="M87 211.6L96 211.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 211.6L96 200.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 200.1L83.6 200.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 200.1L85.06094230449969 200.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 200.1L85.06094230449969 199.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="209.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="219.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 218.3L62 221" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 221L62.50970056632446 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 221L61.49029943367554 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 221L88 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 221L88 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 230L36 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 230L36 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 221L44 230" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="226.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">05</text>
+<text x="66" y="224.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Выход из гнезда</text>
+<text x="66" y="228.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y2</text>
+<path d="M62 230L62 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 233.3L62.52193337991625 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 233.3L61.47806662008375 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 233.3L85 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 233.3L82 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 239L39 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 239L42 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="237.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a1, p21</text>
+<path d="M62 239L62 240.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 240.9L62.45669170742672 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 240.9L61.54330829257328 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 247.6L62 240.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 240.9L87 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 247.6L62 254.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 254.29999999999998L37 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="248.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a1 · ¬p21 ?</text>
+<path d="M87 247.6L96 247.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 247.6L96 236.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 236.1L83.6 236.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 236.1L85.06094230449969 236.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 236.1L85.06094230449969 235.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="245.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="255.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 254.3L62 257" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 257L62.50970056632446 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 257L61.49029943367554 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 257L88 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 257L88 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 266L36 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 266L36 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 257L44 266" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="262.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">06</text>
+<text x="66" y="260.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Разворот к D2</text>
+<text x="66" y="264.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YC2</text>
+<path d="M62 266L62 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 269.3L62.52193337991625 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 269.3L61.47806662008375 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 269.3L85 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 269.3L82 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 275L39 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 275L42 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="273.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   c2</text>
+<path d="M62 275L62 276.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 276.9L62.45669170742672 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 276.9L61.54330829257328 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 283.6L62 276.90000000000003" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 276.90000000000003L87 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 283.6L62 290.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 290.3L37 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="284.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">c2 ?</text>
+<path d="M87 283.6L96 283.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 283.6L96 272.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 272.1L83.6 272.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 272.1L85.06094230449969 272.75241672489534" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 272.1L85.06094230449969 271.4475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="281.97720000000004" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="291.0602" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 290.3L62 293" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 293L62.50970056632446 291.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 293L61.49029943367554 291.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M36 293L88 293" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 293L88 302" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M88 302L36 302" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M36 302L36 293" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M44 293L44 302" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="40" y="298.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">07</text>
+<text x="66" y="296.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Подвод D2 к гнезду</text>
+<text x="66" y="300.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y1</text>
+<path d="M62 302L62 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 305.3L62.52193337991625 304.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 305.3L61.47806662008375 304.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M42 305.3L85 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M85 305.3L82 311" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M82 311L39 311" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M39 311L42 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="62" y="309.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a2, p21</text>
+<path d="M62 311L62 312.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 312.9L62.45669170742672 311.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 312.9L61.54330829257328 311.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M37 319.6L62 312.90000000000003" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 312.90000000000003L87 319.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M87 319.6L62 326.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M62 326.3L37 319.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="62" y="320.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a2 · ¬p21 ?</text>
+<path d="M87 319.6L96 319.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 319.6L96 308.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M96 308.1L83.6 308.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 308.1L85.06094230449969 308.75241672489534" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M83.6 308.1L85.06094230449969 307.4475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="91.7" y="317.97720000000004" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="67" y="327.0602" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M62 326.3L62 331.6" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 331.6L62.50970056632446 330.45863882460964" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M62 331.6L61.49029943367554 330.45863882460964" stroke="black" stroke-width="0.3" fill="none"/>
+<circle cx="62" cy="335" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="62" y="336.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">1</text>
+<text x="155" y="26.0302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="700">ВЫГРУЗКА И СНЯТИЕ ДЕТАЛИ</text>
+<path d="M116 29L193 29" stroke="black" stroke-width="0.22" fill="none"/>
+<circle cx="151" cy="35" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="151" y="36.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">1</text>
+<path d="M151 38.4L151 41" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 41L151.65241672489532 39.539057695500304" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 41L150.34758327510468 39.539057695500304" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 41L177 41" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 41L177 50" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 50L125 50" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 50L125 41" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 41L133 50" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="46.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">08</text>
+<text x="155" y="44.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Укладка детали</text>
+<text x="155" y="48.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y6</text>
+<path d="M151 50L151 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 53.3L151.52193337991625 52.131246156400245" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 53.3L150.47806662008375 52.131246156400245" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 53.3L174 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 53.3L171 59" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 59L128 59" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 59L131 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="57.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   d21, p21</text>
+<path d="M151 59L151 60.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 60.9L151.45669170742673 59.877340386850214" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 60.9L150.54330829257327 59.877340386850214" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 67.6L151 60.89999999999999" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 60.89999999999999L176 67.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 67.6L151 74.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 74.3L126 67.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="68.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">d21 · p21 ?</text>
+<path d="M176 67.6L185 67.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 67.6L185 56.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 56.1L172.6 56.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 56.1L174.0609423044997 56.75241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 56.1L174.0609423044997 55.44758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="65.9772" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="75.06020000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 74.3L151 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 77L151.50970056632445 75.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 77L150.49029943367555 75.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 77L177 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 77L177 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 86L125 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 86L125 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 77L133 86" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="82.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">09</text>
+<text x="155" y="80.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Выход от накопителя</text>
+<text x="155" y="84.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y2</text>
+<path d="M151 86L151 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 89.3L151.52193337991625 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 89.3L150.47806662008375 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 89.3L174 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 89.3L171 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 95L128 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 95L131 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="93.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a1, p12, p11</text>
+<path d="M151 95L151 96.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 96.9L151.45669170742673 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 96.9L150.54330829257327 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 103.6L151 96.89999999999999" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 96.89999999999999L176 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 103.6L151 110.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 110.3L126 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="104.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a1 · ¬p12 · p11 ?</text>
+<path d="M176 103.6L185 103.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 103.6L185 92.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 92.1L172.6 92.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 92.1L174.0609423044997 92.75241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 92.1L174.0609423044997 91.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="101.9772" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="111.06020000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 110.3L151 113" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 113L151.50970056632445 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 113L150.49029943367555 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 113L177 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 113L177 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 122L125 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 122L125 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 113L133 122" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="118.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">10</text>
+<text x="155" y="116.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Запрос обмена</text>
+<text x="155" y="120.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YM3</text>
+<path d="M151 122L151 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 125.3L151.52193337991625 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 125.3L150.47806662008375 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 125.3L174 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 125.3L171 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 131L128 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 131L131 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="129.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   m2, m1, m3, m5</text>
+<path d="M151 131L151 132.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 132.9L151.45669170742673 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 132.9L150.54330829257327 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 139.6L151 132.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 132.9L176 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 139.6L151 146.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 146.29999999999998L126 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="140.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">m2 · m1 · m3 · ¬m5 ?</text>
+<path d="M176 139.6L185 139.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 139.6L185 128.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 128.1L172.6 128.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 128.1L174.0609423044997 128.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 128.1L174.0609423044997 127.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="137.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="147.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 146.3L151 149" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 149L151.50970056632445 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 149L150.49029943367555 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 149L177 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 149L177 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 158L125 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 158L125 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 149L133 158" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="154.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">11</text>
+<text x="155" y="152.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Поворот к станку</text>
+<text x="155" y="156.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YB2 + YM3</text>
+<path d="M151 158L151 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 161.3L151.52193337991625 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 161.3L150.47806662008375 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 161.3L174 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 161.3L171 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 167L128 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 167L131 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="165.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   b2</text>
+<path d="M151 167L151 168.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 168.9L151.45669170742673 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 168.9L150.54330829257327 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 175.6L151 168.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 168.9L176 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 175.6L151 182.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 182.29999999999998L126 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="176.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">b2 ?</text>
+<path d="M176 175.6L185 175.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 175.6L185 164.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 164.1L172.6 164.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 164.1L174.0609423044997 164.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 164.1L174.0609423044997 163.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="173.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="183.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 182.3L151 185" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 185L151.50970056632445 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 185L150.49029943367555 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 185L177 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 185L177 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 194L125 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 194L125 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 185L133 194" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="190.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">12</text>
+<text x="155" y="188.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Подвод D2 к детали</text>
+<text x="155" y="192.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y1 + YM3</text>
+<path d="M151 194L151 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 197.3L151.52193337991625 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 197.3L150.47806662008375 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 197.3L174 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 197.3L171 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 203L128 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 203L131 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="201.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a2</text>
+<path d="M151 203L151 204.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 204.9L151.45669170742673 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 204.9L150.54330829257327 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 211.6L151 204.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 204.9L176 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 211.6L151 218.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 218.29999999999998L126 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="212.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a2 ?</text>
+<path d="M176 211.6L185 211.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 211.6L185 200.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 200.1L172.6 200.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 200.1L174.0609423044997 200.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 200.1L174.0609423044997 199.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="209.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="219.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 218.3L151 221" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 221L151.50970056632445 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 221L150.49029943367555 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 221L177 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 221L177 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 230L125 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 230L125 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 221L133 230" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="226.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">13</text>
+<text x="155" y="224.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Зажим детали</text>
+<text x="155" y="228.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y5 + YM3</text>
+<path d="M151 230L151 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 233.3L151.52193337991625 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 233.3L150.47806662008375 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 233.3L174 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 233.3L171 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 239L128 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 239L131 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="237.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   d22, p12</text>
+<path d="M151 239L151 240.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 240.9L151.45669170742673 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 240.9L150.54330829257327 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 247.6L151 240.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 240.9L176 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 247.6L151 254.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 254.29999999999998L126 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="248.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">d22 · p12 ?</text>
+<path d="M176 247.6L185 247.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 247.6L185 236.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 236.1L172.6 236.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 236.1L174.0609423044997 236.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 236.1L174.0609423044997 235.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="245.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="255.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 254.3L151 257" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 257L151.50970056632445 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 257L150.49029943367555 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 257L177 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 257L177 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 266L125 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 266L125 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 257L133 266" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="262.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">14</text>
+<text x="155" y="260.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Разжим патрона</text>
+<text x="155" y="264.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YE1 + YM3</text>
+<path d="M151 266L151 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 269.3L151.52193337991625 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 269.3L150.47806662008375 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 269.3L174 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 269.3L171 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 275L128 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 275L131 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="273.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   e1, e2</text>
+<path d="M151 275L151 276.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 276.9L151.45669170742673 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 276.9L150.54330829257327 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 283.6L151 276.90000000000003" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 276.90000000000003L176 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 283.6L151 290.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 290.3L126 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="284.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">e1 · ¬e2 ?</text>
+<path d="M176 283.6L185 283.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 283.6L185 272.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 272.1L172.6 272.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 272.1L174.0609423044997 272.75241672489534" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 272.1L174.0609423044997 271.4475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="281.97720000000004" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="291.0602" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 290.3L151 293" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 293L151.50970056632445 291.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 293L150.49029943367555 291.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M125 293L177 293" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 293L177 302" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M177 302L125 302" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M125 302L125 293" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M133 293L133 302" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="129" y="298.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">15</text>
+<text x="155" y="296.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Отвод от патрона</text>
+<text x="155" y="300.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YB3 + YM3</text>
+<path d="M151 302L151 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 305.3L151.52193337991625 304.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 305.3L150.47806662008375 304.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M131 305.3L174 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M174 305.3L171 311" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M171 311L128 311" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M128 311L131 305.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="151" y="309.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   b3</text>
+<path d="M151 311L151 312.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 312.9L151.45669170742673 311.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 312.9L150.54330829257327 311.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M126 319.6L151 312.90000000000003" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 312.90000000000003L176 319.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M176 319.6L151 326.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M151 326.3L126 319.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="151" y="320.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">b3 ?</text>
+<path d="M176 319.6L185 319.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 319.6L185 308.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M185 308.1L172.6 308.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 308.1L174.0609423044997 308.75241672489534" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M172.6 308.1L174.0609423044997 307.4475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="180.7" y="317.97720000000004" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="156" y="327.0602" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M151 326.3L151 331.6" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 331.6L151.50970056632445 330.45863882460964" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M151 331.6L150.49029943367555 330.45863882460964" stroke="black" stroke-width="0.3" fill="none"/>
+<circle cx="151" cy="335" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="151" y="336.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">2</text>
+<text x="244" y="26.0302" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.03" font-weight="700">УСТАНОВКА И ВОЗВРАТ</text>
+<path d="M205 29L282 29" stroke="black" stroke-width="0.22" fill="none"/>
+<circle cx="240" cy="35" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="240" y="36.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">2</text>
+<path d="M240 38.4L240 41" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 41L240.65241672489532 39.539057695500304" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 41L239.34758327510468 39.539057695500304" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 41L266 41" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 41L266 50" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 50L214 50" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 50L214 41" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 41L222 50" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="46.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">16</text>
+<text x="244" y="44.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Разворот к D1</text>
+<text x="244" y="48.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YC1 + YM3</text>
+<path d="M240 50L240 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 53.3L240.52193337991625 52.131246156400245" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 53.3L239.47806662008375 52.131246156400245" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 53.3L263 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 53.3L260 59" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 59L217 59" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 59L220 53.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="57.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   c1</text>
+<path d="M240 59L240 60.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 60.9L240.45669170742673 59.877340386850214" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 60.9L239.54330829257327 59.877340386850214" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 67.6L240 60.89999999999999" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 60.89999999999999L265 67.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 67.6L240 74.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 74.3L215 67.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="68.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">c1 ?</text>
+<path d="M265 67.6L274 67.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 67.6L274 56.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 56.1L261.6 56.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 56.1L263.0609423044997 56.75241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 56.1L263.0609423044997 55.44758327510469" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="65.9772" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="75.06020000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 74.3L240 77" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 77L240.50970056632445 75.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 77L239.49029943367555 75.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 77L266 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 77L266 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 86L214 86" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 86L214 77" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 77L222 86" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="82.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">17</text>
+<text x="244" y="80.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Ввод заготовки</text>
+<text x="244" y="84.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YB2 + YM3</text>
+<path d="M240 86L240 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 89.3L240.52193337991625 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 89.3L239.47806662008375 88.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 89.3L263 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 89.3L260 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 95L217 95" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 95L220 89.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="93.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   b2</text>
+<path d="M240 95L240 96.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 96.9L240.45669170742673 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 96.9L239.54330829257327 95.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 103.6L240 96.89999999999999" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 96.89999999999999L265 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 103.6L240 110.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 110.3L215 103.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="104.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">b2 ?</text>
+<path d="M265 103.6L274 103.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 103.6L274 92.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 92.1L261.6 92.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 92.1L263.0609423044997 92.75241672489531" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 92.1L263.0609423044997 91.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="101.9772" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="111.06020000000001" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 110.3L240 113" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 113L240.50970056632445 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 113L239.49029943367555 111.85863882460961" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 113L266 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 113L266 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 122L214 122" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 122L214 113" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 113L222 122" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="118.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">18</text>
+<text x="244" y="116.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Зажим патрона</text>
+<text x="244" y="120.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YE2 + YM3</text>
+<path d="M240 122L240 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 125.3L240.52193337991625 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 125.3L239.47806662008375 124.13124615640024" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 125.3L263 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 125.3L260 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 131L217 131" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 131L220 125.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="129.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   e2, e1</text>
+<path d="M240 131L240 132.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 132.9L240.45669170742673 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 132.9L239.54330829257327 131.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 139.6L240 132.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 132.9L265 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 139.6L240 146.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 146.29999999999998L215 139.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="140.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">e2 · ¬e1 ?</text>
+<path d="M265 139.6L274 139.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 139.6L274 128.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 128.1L261.6 128.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 128.1L263.0609423044997 128.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 128.1L263.0609423044997 127.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="137.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="147.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 146.3L240 149" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 149L240.50970056632445 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 149L239.49029943367555 147.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 149L266 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 149L266 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 158L214 158" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 158L214 149" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 149L222 158" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="154.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">19</text>
+<text x="244" y="152.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Раскрытие D1</text>
+<text x="244" y="156.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y4 + YM3</text>
+<path d="M240 158L240 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 161.3L240.52193337991625 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 161.3L239.47806662008375 160.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 161.3L263 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 161.3L260 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 167L217 167" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 167L220 161.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="165.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   d11, e2</text>
+<path d="M240 167L240 168.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 168.9L240.45669170742673 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 168.9L239.54330829257327 167.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 175.6L240 168.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 168.9L265 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 175.6L240 182.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 182.29999999999998L215 175.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="176.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">d11 · e2 ?</text>
+<path d="M265 175.6L274 175.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 175.6L274 164.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 164.1L261.6 164.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 164.1L263.0609423044997 164.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 164.1L263.0609423044997 163.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="173.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="183.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 182.3L240 185" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 185L240.50970056632445 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 185L239.49029943367555 183.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 185L266 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 185L266 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 194L214 194" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 194L214 185" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 185L222 194" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="190.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">20</text>
+<text x="244" y="188.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Отвод от станка</text>
+<text x="244" y="192.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">Y2 + YM3</text>
+<path d="M240 194L240 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 197.3L240.52193337991625 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 197.3L239.47806662008375 196.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 197.3L263 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 197.3L260 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 203L217 203" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 203L220 197.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="201.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   a1, p11, p12</text>
+<path d="M240 203L240 204.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 204.9L240.45669170742673 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 204.9L239.54330829257327 203.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 211.6L240 204.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 204.9L265 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 211.6L240 218.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 218.29999999999998L215 211.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="212.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">a1 · ¬p11 · p12 ?</text>
+<path d="M265 211.6L274 211.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 211.6L274 200.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 200.1L261.6 200.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 200.1L263.0609423044997 200.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 200.1L263.0609423044997 199.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="209.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="219.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 218.3L240 221" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 221L240.50970056632445 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 221L239.49029943367555 219.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 221L266 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 221L266 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 230L214 230" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 230L214 221" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 221L222 230" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="226.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">21</text>
+<text x="244" y="224.55640000000002" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Возврат к накопителю</text>
+<text x="244" y="228.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YB1 + YM3</text>
+<path d="M240 230L240 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 233.3L240.52193337991625 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 233.3L239.47806662008375 232.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 233.3L263 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 233.3L260 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 239L217 239" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 239L220 233.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="237.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   b1, a1</text>
+<path d="M240 239L240 240.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 240.9L240.45669170742673 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 240.9L239.54330829257327 239.87734038685022" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 247.6L240 240.9" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 240.9L265 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 247.6L240 254.29999999999998" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 254.29999999999998L215 247.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="248.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">b1 · a1 ?</text>
+<path d="M265 247.6L274 247.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 247.6L274 236.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 236.1L261.6 236.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 236.1L263.0609423044997 236.7524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 236.1L263.0609423044997 235.44758327510468" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="245.97719999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="255.06019999999998" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 254.3L240 257" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 257L240.50970056632445 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 257L239.49029943367555 255.8586388246096" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M214 257L266 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 257L266 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M266 266L214 266" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M214 266L214 257" stroke="black" stroke-width="0.36" fill="none"/>
+<path d="M222 257L222 266" stroke="black" stroke-width="0.22" fill="none"/>
+<text x="218" y="262.5608" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.12" font-weight="700">22</text>
+<text x="244" y="260.5564" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.96" font-weight="400">Снятие запроса</text>
+<text x="244" y="264.6472" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.08" font-weight="700">YM3 = 0</text>
+<path d="M240 266L240 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 269.3L240.52193337991625 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 269.3L239.47806662008375 268.13124615640027" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 269.3L263 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M263 269.3L260 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M260 275L217 275" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M217 275L220 269.3" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="240" y="273.102" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Опрос   m3</text>
+<path d="M240 275L240 276.9" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 276.9L240.45669170742673 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 276.9L239.54330829257327 275.87734038685016" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 283.6L240 276.90000000000003" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 276.90000000000003L265 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 283.6L240 290.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 290.3L215 283.6" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="284.6336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">¬m3 ?</text>
+<path d="M265 283.6L274 283.6" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 283.6L274 272.1" stroke="black" stroke-width="0.25" fill="none"/>
+<path d="M274 272.1L261.6 272.1" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 272.1L263.0609423044997 272.75241672489534" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M261.6 272.1L263.0609423044997 271.4475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<text x="269.7" y="281.97720000000004" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.58" font-weight="400">Нет</text>
+<text x="245" y="291.0602" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.53" font-weight="400">Да</text>
+<path d="M240 290.3L240 296.3" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 296.3L240.65241672489532 294.83905769550034" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 296.3L239.34758327510468 294.83905769550034" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M215 303L240 296.3" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 296.3L265 303" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M265 303L240 309.7" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M240 309.7L215 303" stroke="black" stroke-width="0.35" fill="none"/>
+<text x="240" y="304.0336" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.04" font-weight="700">R = 1?</text>
+<path d="M265 303L272.6 303" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M272.6 303L271.13905769550036 302.3475832751047" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M272.6 303L271.13905769550036 303.6524167248953" stroke="black" stroke-width="0.3" fill="none"/>
+<circle cx="276" cy="303" r="3.4" fill="none" stroke="black" stroke-width="0.36"/>
+<text x="276" y="304.0676" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3.14" font-weight="700">3</text>
+<text x="269" y="300.901" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.65" font-weight="400">Да</text>
+<text x="245" y="313.901" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.65" font-weight="400">Нет</text>
+<path d="M240 309.7L240 319" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 319L240.65241672489532 317.53905769550033" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M240 319L239.34758327510468 317.53905769550033" stroke="black" stroke-width="0.3" fill="none"/>
+<path d="M220 319L260 319" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M220 327L260 327" stroke="black" stroke-width="0.35" fill="none"/>
+<path d="M220.0 327.0L219.68616361708862 326.9876693349325" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.68616361708862 326.9876693349325L219.3742621398391 326.95075336238057" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.3742621398391 326.95075336238057L219.06621854457637 326.88947968159073" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.06621854457637 326.88947968159073L218.7639320225002 326.8042260651806" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.7639320225002 326.8042260651806L218.46926627053963 326.6955181300452" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.46926627053963 326.6955181300452L218.1840380010418 326.5640260967535" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.1840380010418 326.5640260967535L217.91000574113622 326.4105606574164" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.91000574113622 326.4105606574164L217.64885899083012 326.2360679774998" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.64885899083012 326.2360679774998L217.40220780667926 326.0416238624001" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.40220780667926 326.0416238624001L217.17157287525382 325.8284271247462" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.17157287525382 325.8284271247462L216.95837613759988 325.59779219332074" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.95837613759988 325.59779219332074L216.7639320225002 325.3511410091699" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.7639320225002 325.3511410091699L216.58943934258363 325.0899942588638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.58943934258363 325.0899942588638L216.43597390324652 324.8159619989582" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.43597390324652 324.8159619989582L216.30448186995486 324.53073372946034" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.30448186995486 324.53073372946034L216.19577393481939 324.2360679774998" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.19577393481939 324.2360679774998L216.1105203184093 323.9337814554236" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.1105203184093 323.9337814554236L216.04924663761946 323.62573786016094" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.04924663761946 323.62573786016094L216.01233066506748 323.3138363829114" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.01233066506748 323.3138363829114L216.0 323.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.0 323.0L216.01233066506748 322.6861636170886" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.01233066506748 322.6861636170886L216.04924663761946 322.37426213983906" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.04924663761946 322.37426213983906L216.1105203184093 322.0662185445764" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.1105203184093 322.0662185445764L216.19577393481939 321.7639320225002" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.19577393481939 321.7639320225002L216.30448186995486 321.46926627053966" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.30448186995486 321.46926627053966L216.43597390324652 321.1840380010418" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.43597390324652 321.1840380010418L216.58943934258363 320.9100057411362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.58943934258363 320.9100057411362L216.7639320225002 320.6488589908301" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.7639320225002 320.6488589908301L216.95837613759988 320.40220780667926" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M216.95837613759988 320.40220780667926L217.17157287525382 320.1715728752538" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.17157287525382 320.1715728752538L217.40220780667926 319.9583761375999" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.40220780667926 319.9583761375999L217.64885899083012 319.7639320225002" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.64885899083012 319.7639320225002L217.91000574113622 319.5894393425836" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M217.91000574113622 319.5894393425836L218.1840380010418 319.4359739032465" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.1840380010418 319.4359739032465L218.46926627053963 319.3044818699548" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.46926627053963 319.3044818699548L218.7639320225002 319.1957739348194" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M218.7639320225002 319.1957739348194L219.06621854457637 319.11052031840927" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.06621854457637 319.11052031840927L219.3742621398391 319.04924663761943" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.3742621398391 319.04924663761943L219.68616361708862 319.0123306650675" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M219.68616361708862 319.0123306650675L220.0 319.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.0 319.0L260.3138363829114 319.0123306650675" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.3138363829114 319.0123306650675L260.62573786016094 319.04924663761943" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.62573786016094 319.04924663761943L260.9337814554236 319.11052031840927" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.9337814554236 319.11052031840927L261.2360679774998 319.1957739348194" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.2360679774998 319.1957739348194L261.53073372946034 319.3044818699548" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.53073372946034 319.3044818699548L261.8159619989582 319.4359739032465" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.8159619989582 319.4359739032465L262.0899942588638 319.58943934258366" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.0899942588638 319.58943934258366L262.3511410091699 319.7639320225002" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.3511410091699 319.7639320225002L262.59779219332074 319.9583761375999" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.59779219332074 319.9583761375999L262.8284271247462 320.1715728752538" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.8284271247462 320.1715728752538L263.0416238624001 320.40220780667926" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.0416238624001 320.40220780667926L263.2360679774998 320.6488589908301" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.2360679774998 320.6488589908301L263.41056065741634 320.9100057411362" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.41056065741634 320.9100057411362L263.5640260967535 321.1840380010418" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.5640260967535 321.1840380010418L263.6955181300452 321.46926627053966" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.6955181300452 321.46926627053966L263.8042260651806 321.7639320225002" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.8042260651806 321.7639320225002L263.88947968159073 322.0662185445764" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.88947968159073 322.0662185445764L263.95075336238057 322.37426213983906" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.95075336238057 322.37426213983906L263.9876693349325 322.6861636170886" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.9876693349325 322.6861636170886L264.0 323.0" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M264.0 323.0L263.9876693349325 323.3138363829114" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.9876693349325 323.3138363829114L263.95075336238057 323.62573786016094" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.95075336238057 323.62573786016094L263.88947968159073 323.9337814554236" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.88947968159073 323.9337814554236L263.8042260651806 324.2360679774998" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.8042260651806 324.2360679774998L263.6955181300452 324.53073372946034" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.6955181300452 324.53073372946034L263.5640260967535 324.8159619989582" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.5640260967535 324.8159619989582L263.41056065741634 325.0899942588638" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.41056065741634 325.0899942588638L263.2360679774998 325.3511410091699" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.2360679774998 325.3511410091699L263.0416238624001 325.59779219332074" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M263.0416238624001 325.59779219332074L262.8284271247462 325.8284271247462" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.8284271247462 325.8284271247462L262.59779219332074 326.0416238624001" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.59779219332074 326.0416238624001L262.3511410091699 326.2360679774998" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.3511410091699 326.2360679774998L262.0899942588638 326.41056065741634" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M262.0899942588638 326.41056065741634L261.8159619989582 326.5640260967535" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.8159619989582 326.5640260967535L261.53073372946034 326.6955181300452" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.53073372946034 326.6955181300452L261.2360679774998 326.8042260651806" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M261.2360679774998 326.8042260651806L260.9337814554236 326.88947968159073" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.9337814554236 326.88947968159073L260.62573786016094 326.95075336238057" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.62573786016094 326.95075336238057L260.3138363829114 326.9876693349325" stroke="black" stroke-width="0.32" fill="none"/>
+<path d="M260.3138363829114 326.9876693349325L260.0 327.0" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="240" y="324.02" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="3" font-weight="700">Конец цикла</text>
+<text x="240" y="333.952" font-family="Liberation Sans,Arial,sans-serif" text-anchor="middle" font-size="2.8" font-weight="400">Ожидание подготовки следующей партии</text>
+<path d="M24 342L288 342" stroke="black" stroke-width="0.32" fill="none"/>
+<text x="24" y="348.071" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="3.15" font-weight="700">Общий контроль каждого шага</text>
+<text x="24" y="353.9996" font-family="Liberation Sans,Arial,sans-serif" text-anchor="start" font-size="2.94" font-weight="400">При отказе, потере разрешения или превышении времени блокируется следующий переход. Повторный пуск — после диагностики и проверки S0.</text>
+</svg>
