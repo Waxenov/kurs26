@@ -136,8 +136,8 @@ sub('1.6 Датчики и входные сигналы',0)
 body('Система управления получает 22 входных сигнала. Девять поступают на дискретные входы ПЛК, остальные передаются от приводов и системы ЧПУ. Номера в таблице 2 соответствуют каналам функциональной схемы.')
 ins=[['№','Источник','Вход','Условие формирования логической единицы']]
 for n,(z,u,s) in enumerate(m.channels[:22],1):
- src='Привод '+u if m.kind(n)=='Сеть' else m.kind(n)
- ins.append([n,src,z,s])
+ src={'Сеть':'Привод '+u,'ЧПУ':'Станок','DI':'Датчик'}.get(m.kind(n),m.kind(n))
+ ins.append([n,src,z,s.replace('ЧПУ подтверждает разжим патрона','Патрон разжат').replace('ЧПУ подтверждает зажим патрона','Патрон зажат').replace('ЧПУ разрешает','Станок разрешает') if n!=22 else 'Пуск принят, обработка выполняется'])
 tab('Таблица 2 — Входные сигналы системы управления',[13,29,21,102],ins,[3],11,20)
 body('Для контроля захвата используются два независимых признака. Так, сигнал d22 показывает, что губки D2 находятся в рабочем диапазоне, а p12 подтверждает наличие детали. Разжим патрона разрешён только при одновременном выполнении обоих условий.')
 end()
@@ -231,7 +231,7 @@ from pypdf import PdfReader,PdfWriter,Transformation
 from io import BytesIO
 pdf=base.with_suffix('.pdf')
 doc=PdfReader(BytesIO(pdf.read_bytes()))
-for n,key,folder in [(20,'B','B_v1'),(22,'C','C_v3')]:
+for n,key,folder in [(20,'B','B_v2'),(22,'C','C_v4')]:
  sheet=PdfReader(f'K1620F3/drawings/kompas/{folder}/K1620F3_{key}_A3.pdf').pages[0]
  box=sheet.mediabox
  scale=159/297
@@ -240,4 +240,3 @@ writer=PdfWriter()
 for p in doc.pages:writer.add_page(p)
 writer.add_metadata({'/Title':title,'/Author':author})
 writer.write(str(pdf))
-
